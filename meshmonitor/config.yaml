@@ -1,6 +1,6 @@
 name: "MeshMonitor"
 description: "Meshtastic Monitoring Dashboard"
-version: "4.18.3"
+version: "4.18.4"
 slug: "meshmonitor"
 url: https://github.com/MrCheng888/meshmonitor-ha
 arch:

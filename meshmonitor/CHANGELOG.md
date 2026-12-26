@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.18.4 (2026-12-26)
+
+- Update to upstream version (changelog: https://github.com/Yeraze/meshmonitor/releases/tag/v4.18.4)
+
+
 ## 4.18.3 (2026-12-18)
 
 - Update to upstream version (changelog: https://github.com/Yeraze/meshmonitor/releases/tag/v4.18.3)
